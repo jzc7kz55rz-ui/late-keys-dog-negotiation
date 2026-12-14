@@ -1,3 +1,9 @@
+"""One excuse for being late, delivered deadpan.
+
+A toddler hid the keys, the dog found them first, and the dog
+understands leverage better than most landlords.
+"""
+
 import os
 
 ENTRY = "Sorry I'm late — my neighbor's toddler hid my keys in the dog's bed, and the dog charged me one sausage to negotiate their release."
